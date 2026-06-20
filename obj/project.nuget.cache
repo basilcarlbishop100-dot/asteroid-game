@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "HoTBS1F+QiQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\greyc\\Desktop\\MyNewApp\\MyNewApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\greyc\\.nuget\\packages\\raylib-cs\\8.0.0\\raylib-cs.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
